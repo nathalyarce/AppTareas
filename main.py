@@ -9,6 +9,7 @@ st.title("📝 Generador de Trabajos Académicos")
 
 # Inicializa el cliente
 API_KEY = st.secrets["API_KEY"]
+client = genai.Client(api_key=API_KEY)
 
 def generar_trabajo(tema, tipo):
     if tipo == "ensayo":
